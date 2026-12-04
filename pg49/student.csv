@@ -1,0 +1,8 @@
+import csv
+
+with open("student.csv", "r", newline="") as file:
+    reader = csv.reader(file)
+    for row in reader:
+        if row:
+            print(row[0])
+
